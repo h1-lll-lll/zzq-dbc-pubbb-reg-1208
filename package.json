@@ -1,0 +1,8 @@
+{
+  "name": "lab-app",
+  "version": "0.0.1",
+  "private": true,
+  "dependencies": {
+    "quokkaberry-dbc-e-o7k1zo": "1.0.0"
+  }
+}
