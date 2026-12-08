@@ -1,0 +1,16 @@
+version: 2
+registries:
+  bb:
+    type: git
+    url: https://bitbucket.org
+    username: ${{secrets.BB_USER}}
+    password: ${{secrets.BB_PASS}}
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    registries:
+      - bb
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 0
