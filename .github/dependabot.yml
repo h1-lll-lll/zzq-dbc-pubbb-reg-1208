@@ -11,6 +11,7 @@ updates:
     registries:
       - bb
     schedule:
-      interval: daily
+      interval: weekly
+    open-pull-requests-limit: 10
     cooldown:
       default-days: 0
